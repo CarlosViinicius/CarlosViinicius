@@ -10,15 +10,36 @@
 
 Desenvolvedor full stack com 1 ano e 7 meses de experiência em Vue.js, React, TypeScript e PHP/Laravel. Também desenvolvo apps mobile com Android Studio e crio agentes e skills no Claude Code para revisar código e testar telas.
 
-**Aberto a oportunidades:** remoto para todo o Brasil, ou híbrido e presencial em Maringá, PR.
+## Projetos
 
-## Experiência
+<a href="https://github.com/CarlosViinicius/cravou"><img src="https://github.com/CarlosViinicius/cravou/raw/HEAD/imagens/capa.png" width="100%" alt="Capa do Cravou"></a>
 
-**Greenn Company · Desenvolvedor Júnior** (fev/2026 a nov/2026)<br>
-Plataforma de pagamentos e vendas de produtos digitais. Telas de cursos com Vue.js e TypeScript, APIs com PHP/Laravel e Node.js, e filas em RabbitMQ.
+### [Cravou](https://github.com/CarlosViinicius/cravou)
 
-**Greenn Company · Desenvolvedor Trainee** (mai/2025 a fev/2026)<br>
-Plataforma de IA que cria cursos com a voz e a imagem do produtor. Interfaces com React, APIs com PHP/Laravel, serviços com Python e testes com Pest.
+App Android com jogos de palavras e de futebol, desafios diários e partidas em grupo ao vivo. [Baixar para Android](https://github.com/CarlosViinicius/cravou/releases/latest/download/Cravou.apk)
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<b>Shawarma Rondofrios</b><br><br>
+Site de pedidos para uma loja de shawarma, com carrinho, entrega e painel administrativo.
+<br><br>
+<code>Next.js</code> <code>TypeScript</code> <code>Supabase</code>
+</td>
+<td width="33%" valign="top">
+<b>Leitor de Notas</b><br><br>
+Programa em que a IA lê fotos e PDFs de notas fiscais e lança os dados na planilha.
+<br><br>
+<code>Node.js</code> <code>IA</code> <code>Mercado Pago</code>
+</td>
+<td width="33%" valign="top">
+<b><a href="https://github.com/CarlosViinicius/Gerador-de-Titulos-e-Descricoes-com-IA">Gerador de títulos com IA</a></b><br><br>
+Cria títulos e descrições de produtos com IA e guarda o histórico.
+<br><br>
+<code>React</code> <code>FastAPI</code> <code>OpenAI</code>
+</td>
+</tr>
+</table>
 
 ## Tecnologias
 
@@ -36,37 +57,9 @@ Plataforma de IA que cria cursos com a voz e a imagem do produtor. Interfaces co
 
 **Testes e IA:** Pest, Playwright, Claude Code, OpenRouter, ElevenLabs e ComfyUI
 
-## Projetos
+<br>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/CarlosViinicius/cravou"><img src="https://github.com/CarlosViinicius/cravou/raw/HEAD/imagens/capa.png" alt="Capa do Cravou"></a>
-<h3><a href="https://github.com/CarlosViinicius/cravou">Cravou</a></h3>
-App Android com jogos de palavras e de futebol, desafios diários e partidas em grupo ao vivo.
-<br><br>
-<code>JavaScript</code> <code>HTML</code> <code>Android</code>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/CarlosViinicius/Gerador-de-Titulos-e-Descricoes-com-IA"><img src="https://github.com/CarlosViinicius/Gerador-de-Titulos-e-Descricoes-com-IA/raw/HEAD/prints/geracoes-ia.png" alt="Tela do gerador com textos criados pela IA"></a>
-<h3><a href="https://github.com/CarlosViinicius/Gerador-de-Titulos-e-Descricoes-com-IA">Gerador de títulos com IA</a></h3>
-Cria títulos e descrições de produtos com IA e guarda o histórico.
-<br><br>
-<code>React</code> <code>FastAPI</code> <code>OpenAI</code> <code>Docker</code>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>Shawarma Rondofrios</h3>
-Site de pedidos para uma loja de shawarma, com carrinho, entrega, acompanhamento do pedido e painel administrativo.
-<br><br>
-<code>Next.js</code> <code>TypeScript</code> <code>Tailwind CSS</code> <code>Supabase</code>
-</td>
-<td width="50%" valign="top">
-<h3>Leitor de Notas</h3>
-Programa para computador em que a IA lê fotos e PDFs de notas fiscais e lança os dados na planilha.
-<br><br>
-<code>Node.js</code> <code>IA</code> <code>Mercado Pago</code>
-</td>
-</tr>
-</table>
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CarlosViinicius/CarlosViinicius/output/cobrinha-escura.svg">
+<img src="https://raw.githubusercontent.com/CarlosViinicius/CarlosViinicius/output/cobrinha.svg" width="100%" alt="Cobrinha comendo os quadradinhos das contribuições">
+</picture>
