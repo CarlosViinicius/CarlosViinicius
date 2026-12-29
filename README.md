@@ -1,62 +1,44 @@
-# 👩🏻‍💻 Carlos Vinicius
+<p align="center">
+<img src="banner.svg" width="100%" alt="Carlos Vinicius, Desenvolvedor Full Stack e estudante de Engenharia de Software">
+</p>
 
-**`Estudante de Engenharia de Software`**
-<div> 
-  <a href="https://www.instagram.com/carlosviinicius__/?hl=pt-br" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-  <a href = "mailto:carlosvendramini51@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/carlos-vinicius-509676282/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
-  
-</div>
+<p align="center">
+<a href="https://www.linkedin.com/in/carlos-vinicius-509676282/"><img src="https://skillicons.dev/icons?i=linkedin" height="42" alt="LinkedIn"></a>&nbsp;
+<a href="mailto:carlosvendramini51@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="42" alt="Gmail"></a>&nbsp;
+<a href="https://www.instagram.com/carlosviinicius__/"><img src="https://skillicons.dev/icons?i=instagram" height="42" alt="Instagram"></a>
+</p>
 
----
+## Tecnologias
 
-### 🤖 Linguagens e Tecnologias
+**Front-end**
 
-<img 
-    align="left" 
-    alt="HTML"
-    title="HTML" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="CSS" 
-    title="CSS"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="JavaScript" 
-    title="JavaScript"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="React"
-    title="React" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" 
-/>
+<img src="https://skillicons.dev/icons?i=vue,react,ts,js,html,css,tailwind" alt="Vue.js, React, TypeScript, JavaScript, HTML, CSS e Tailwind CSS">
 
-<br/>
-<br/>
+**Back-end**
 
-### 📊 Estatísticas
+<img src="https://skillicons.dev/icons?i=php,laravel,nodejs,python,fastapi,rabbitmq,sqlite" alt="PHP, Laravel, Node.js, Python, FastAPI, RabbitMQ e SQLite">
 
-<p>
-  <img 
-    align="left" 
-    alt="GitHub Stats" 
-    height="200" 
-    style="padding-right: 10px;" 
-    src="https://github-readme-stats.vercel.app/api?username=CarlosViinicius&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" 
-  />
+**Ferramentas**
 
+<img src="https://skillicons.dev/icons?i=docker,git,github,vercel" alt="Docker, Git, GitHub e Vercel">
 
+## Projetos
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/CarlosViinicius/cravou"><img src="https://github.com/CarlosViinicius/cravou/raw/HEAD/imagens/capa.png" alt="Capa do Cravou"></a>
+<h3><a href="https://github.com/CarlosViinicius/cravou">Cravou</a></h3>
+App Android com jogos de palavras e de futebol brasileiro, com partidas em grupo ao vivo.
+<br><br>
+<code>JavaScript</code> <code>HTML</code> <code>Android</code>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/CarlosViinicius/Gerador-de-Titulos-e-Descricoes-com-IA"><img src="https://github.com/CarlosViinicius/Gerador-de-Titulos-e-Descricoes-com-IA/raw/HEAD/prints/geracoes-ia.png" alt="Tela do gerador com textos criados pela IA"></a>
+<h3><a href="https://github.com/CarlosViinicius/Gerador-de-Titulos-e-Descricoes-com-IA">Gerador de títulos com IA</a></h3>
+Cria títulos e descrições de produtos com IA e guarda o histórico.
+<br><br>
+<code>React</code> <code>FastAPI</code> <code>OpenAI</code> <code>Docker</code>
+</td>
+</tr>
+</table>
