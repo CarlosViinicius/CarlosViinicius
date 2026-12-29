@@ -20,8 +20,21 @@ jobs:
         with:
           github_user_name: CarlosViinicius
           outputs: |
-            dist/cobrinha.svg?palette=github-light&color_snake=#8250df
-            dist/cobrinha-escura.svg?palette=github-dark&color_snake=#c792ea
+            dist/cobrinha.svg?color_snake=#8250df&color_dots=#e1e7ee,#9be9a8,#40c463,#30a14e,#216e39
+            dist/cobrinha-escura.svg?color_snake=#c792ea&color_dots=#1b2940,#0e5a34,#0f8a48,#26b45f,#5fe39a
+
+      - name: Deixa com a cara do banner
+        working-directory: dist
+        run: |
+          enfeita() {
+            sed -i -E \
+              -e 's|viewBox="[^"]*" width="[^"]*" height="[^"]*"|viewBox="-36 -36 920 184" width="920" height="184"|' \
+              -e "s|</style>|.u{display:none}</style><rect x=\"-36\" y=\"-36\" width=\"920\" height=\"184\" rx=\"16\" fill=\"$2\"/>|" \
+              -e 's|</svg>|<g class="s s0"><circle cx="5.6" cy="6.4" r="1.7" fill="#0b1220"/><circle cx="10.4" cy="6.4" r="1.7" fill="#0b1220"/></g></svg>|' \
+              "$1"
+          }
+          enfeita cobrinha.svg "#f3f6fa"
+          enfeita cobrinha-escura.svg "#0e1829"
 
       - name: Publica no branch output
         working-directory: dist
