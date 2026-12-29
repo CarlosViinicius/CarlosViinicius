@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 280" role="img" aria-label="Carlos Vinicius, Desenvolvedor Full Stack">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#13233a"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#42b883" stop-opacity=".35"/><stop offset="1" stop-color="#42b883" stop-opacity="0"/></radialGradient>
+<clipPath id="c"><rect width="1000" height="280" rx="18"/></clipPath>
+</defs>
+<style>
+.s{font-family:'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif}
+.m{font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:19px}
+.cur{animation:b 1.1s steps(1) infinite}
+.g{animation:d 9s ease-in-out infinite alternate}
+@keyframes b{50%{opacity:0}}
+@keyframes d{to{transform:translate(-90px,40px)}}
+@media (prefers-reduced-motion:reduce){.cur,.g{animation:none}}
+</style>
+<g clip-path="url(#c)">
+<rect width="1000" height="280" fill="url(#bg)"/>
+<circle class="g" cx="900" cy="60" r="260" fill="url(#glow)"/>
+<g class="s">
+<text x="52" y="122" font-size="58" font-weight="700" fill="#f4f7fb">Carlos Vinicius</text>
+<text x="54" y="170" font-size="28" font-weight="600" fill="#5fd3a2">Desenvolvedor Full Stack</text>
+<text x="54" y="210" font-size="21" fill="#a9b8cc">Estudante de Engenharia de Software</text>
+</g>
+<rect x="590" y="44" width="362" height="192" rx="12" fill="#0a101b" stroke="#2a3b55"/>
+<circle cx="612" cy="66" r="5.5" fill="#ff5f57"/><circle cx="631" cy="66" r="5.5" fill="#febc2e"/><circle cx="650" cy="66" r="5.5" fill="#28c840"/>
+<g class="m" fill="#d7e0ec">
+<text x="612" y="106"><tspan fill="#c792ea">const</tspan> stack = {</text>
+<text x="634" y="136">front: [<tspan fill="#a5d6a7">'Vue'</tspan>, <tspan fill="#a5d6a7">'React'</tspan>],</text>
+<text x="634" y="166">back: [<tspan fill="#a5d6a7">'Laravel'</tspan>, <tspan fill="#a5d6a7">'Node'</tspan>],</text>
+<text x="612" y="196">}</text>
+</g>
+<rect class="cur" x="628" y="180" width="10" height="20" fill="#5fd3a2"/>
+</g></svg>
